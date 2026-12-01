@@ -75,9 +75,9 @@ function DashboardVariant({ data }) {
       {/* HERO / INTRO */}
       <section className="dash-hero">
         <div className="dash-hero__l">
-          <div className="dash-hero__crumb">services › resume › {data.name.toLowerCase().replace(/[^a-z]+/g, "-")}</div>
+          <div className="dash-hero__crumb">services › resume › {data.name.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-+|-+$/g, "")}</div>
           <h1 className="dash-hero__headline">
-            Backend platforms,<br />financial systems,<br /><span className="dash-hero__accent">on-call with a smile.</span>
+            I build backend systems<br /><span className="dash-hero__accent">and keep them running.</span>
           </h1>
           <p className="dash-hero__body">{data.intro}</p>
           <div className="dash-hero__links">
@@ -91,7 +91,7 @@ function DashboardVariant({ data }) {
           </div>
         </div>
         <div className="dash-hero__r">
-          <PhotoPlaceholder size={200} label="portrait.jpg" />
+          <PhotoPlaceholder size={280} label="portrait.jpg" />
           <div className="dash-hero__cap">id: fuentesjr · status: available for interesting problems</div>
         </div>
       </section>
